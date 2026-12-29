@@ -1,0 +1,5 @@
+{
+  "index": {
+    "paypalDatasourceConstructor": "Crea una nuova istanza del Datasource PayPal."
+  }
+}
